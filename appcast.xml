@@ -1,10 +1,34 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>cozydev</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Tue, 01 Dec 2026 19:32:45 +0100</pubDate>
+            <link>https://cozydev.io</link>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[cozydev 1.0.0 is the first public version.
+
+A free, open-source terminal for macOS, built on Ghostty and made for running AI coding agents. Behind the text a small living scene follows what Claude Code is doing, and the sun, the moon and the weather where you are. The scene lives in a layer of its own, so the rest of your Mac hardly feels it.
+
+- **Five themes:** Lighthouse, Sea Railway, Deepwood, Mountain Hut and Lagoon, under cozydev ▸ Themes.
+- **Claude Code** 2.1.326 or later is followed through its hooks and status line, once you say yes. Codex and Gemini CLI run in a tab like any program; following them is untried in this version.
+- **Your own theme:** Make Your Own Theme… opens Claude Code in a folder of your own, and Share Your Theme… offers it to everyone.
+- **Updates:** cozydev looks for a new version once a day and never installs one without asking.
+
+macOS 15 or later on Apple silicon.
+]]></description>
+            <enclosure url="https://github.com/cozydevapp/cozydev/releases/download/v1.0.0/cozydev.dmg" length="32731566" type="application/octet-stream" sparkle:edSignature="+e2vBwBw6GUbqOF4gxpqlxrNHLe5NTE/ivMG+td8HAzrrTfhdBqzdbu7iKJL1+HlY5o1nYJKW0l4M2UBJHGjBQ=="/>
+        </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: UPCveR0VLcIE/saZGsjsUD6Jh7t/hxZgomJ8Dno4ND55GF5frpK3DeqJhf5eZRg9BipiAXTbnI/bgxuY6ndsCw==
-length: 428
+</rss>
+<!-- sparkle-signatures:
+edSignature: OF8sULRg1hB7ka0TyVXTG5HeYdLBgsht/TOJ8gI7NvO1pgsFM0NnIdqITyKaP2uGp0ih2w0AsOp+Eo33dnkuAA==
+length: 2143
 -->
